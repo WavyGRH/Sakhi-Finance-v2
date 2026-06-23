@@ -1,0 +1,34 @@
+{
+  "auc": 0.6576649200591159,
+  "train_auc": 0.708526205256941,
+  "overfit_gap": 0.05086128519782507,
+  "ece_raw": 0.028285278647207694,
+  "ece_calibrated": 0.01329197900808369,
+  "n_train": 15000,
+  "n_calibration": 5000,
+  "n_test": 5000,
+  "default_rate_train": 0.3384666666666667,
+  "default_rate_test": 0.3384,
+  "monotone_constraints": {
+    "avg_monthly_inflow": -1,
+    "income_regularity": -1,
+    "savings_ratio": -1,
+    "bill_on_time_ratio": -1,
+    "discretionary_spend_ratio": 1,
+    "emi_count": 1,
+    "atm_withdrawal_ratio": 1,
+    "psychometric_score": -1,
+    "dependents": 1
+  },
+  "feature_importance": {
+    "avg_monthly_inflow": 630.8963404332753,
+    "income_regularity": 1597.1717906484555,
+    "savings_ratio": 4600.316796184554,
+    "bill_on_time_ratio": 4240.1324117743225,
+    "discretionary_spend_ratio": 1320.9103141725645,
+    "emi_count": 2599.9886930172797,
+    "atm_withdrawal_ratio": 644.8668407469086,
+    "psychometric_score": 2868.2089247188997,
+    "dependents": 1078.1192763887811
+  }
+}

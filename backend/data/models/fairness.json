@@ -1,0 +1,77 @@
+{
+  "approval_threshold_pd": 0.42,
+  "overall_approval": {
+    "sakhi": 0.737,
+    "baseline": 0.737
+  },
+  "axes": {
+    "gender": {
+      "baseline": {
+        "groups": {
+          "F": 0.674,
+          "M": 0.801
+        },
+        "disparate_impact": 0.841,
+        "pass": true
+      },
+      "sakhi": {
+        "groups": {
+          "F": 0.734,
+          "M": 0.74
+        },
+        "disparate_impact": 0.992,
+        "pass": true
+      },
+      "sakhi_tpr": {
+        "F": 0.798,
+        "M": 0.8
+      }
+    },
+    "region": {
+      "baseline": {
+        "groups": {
+          "rural": 0.578,
+          "urban": 0.897
+        },
+        "disparate_impact": 0.644,
+        "pass": false
+      },
+      "sakhi": {
+        "groups": {
+          "rural": 0.73,
+          "urban": 0.744
+        },
+        "disparate_impact": 0.981,
+        "pass": true
+      },
+      "sakhi_tpr": {
+        "rural": 0.783,
+        "urban": 0.814
+      }
+    }
+  },
+  "sakhi_calibration_by_group": {
+    "gender": {
+      "F": {
+        "pred": 0.343,
+        "obs": 0.336
+      },
+      "M": {
+        "pred": 0.337,
+        "obs": 0.34
+      }
+    },
+    "region": {
+      "rural": {
+        "pred": 0.346,
+        "obs": 0.348
+      },
+      "urban": {
+        "pred": 0.334,
+        "obs": 0.329
+      }
+    }
+  },
+  "n_test": 5000,
+  "baseline_rule": "avg_monthly_inflow >= 10603"
+}

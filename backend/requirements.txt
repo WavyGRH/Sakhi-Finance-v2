@@ -1,0 +1,38 @@
+fastapi>=0.115,<0.120
+uvicorn[standard]>=0.30,<0.35
+pydantic>=2.9,<3.0
+python-multipart>=0.0.12
+python-dotenv>=1.0      # loads backend/.env (LLM provider/model/keys)
+sqlalchemy>=2.0,<2.1
+lightgbm>=4.5
+shap>=0.46
+dice-ml>=0.11
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+pdfplumber>=0.11
+reportlab>=4.2
+joblib>=1.4
+matplotlib>=3.9
+faker>=30
+# LLM statement parser (provider-agnostic). Install ONE provider package for the LLM you
+# have access to and set LLM_PROVIDER / LLM_MODEL + its API key:
+#   pip install langchain-anthropic   (LLM_PROVIDER=anthropic, ANTHROPIC_API_KEY)
+#   pip install langchain-openai      (LLM_PROVIDER=openai,    OPENAI_API_KEY)
+#   pip install langchain-ollama      (LLM_PROVIDER=ollama,    local, no key)
+#   pip install langchain-groq        (LLM_PROVIDER=groq,      GROQ_API_KEY)
+# With no provider installed, the parser degrades to the offline pdfplumber reader.
+langchain>=0.3
+langchain-core>=0.3
+langchain-groq>=0.2
+
+# Text-to-speech: gTTS (Google Translate TTS) is the primary voice (natural Hindi/English,
+# free, no key, needs network). eSpeak NG is the offline fallback and is a SYSTEM dependency
+# (NOT pip): Windows `winget install eSpeak-NG.eSpeak-NG`, Linux `apt install espeak-ng`,
+# macOS `brew install espeak-ng`. The server finds it on PATH or at the default install path.
+gTTS>=2.5
+
+# Auth + users database (Supabase Postgres). Set DATABASE_URL + AUTH_SECRET in backend/.env.
+bcrypt>=4.1
+PyJWT>=2.8
+psycopg[binary]>=3.2

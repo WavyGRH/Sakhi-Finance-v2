@@ -1,0 +1,11 @@
+[
+  "avg_monthly_inflow",
+  "income_regularity",
+  "savings_ratio",
+  "bill_on_time_ratio",
+  "discretionary_spend_ratio",
+  "emi_count",
+  "atm_withdrawal_ratio",
+  "psychometric_score",
+  "dependents"
+]
